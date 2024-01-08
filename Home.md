@@ -5,5 +5,5 @@ Je kan over de volgende punten lezen:
 * [Analyseren](https://github.com/yassirog/the-startup-responsive-interactieve-website/wiki/%F0%9F%94%8E-Analyseren)
 * [Ontwerpen](https://github.com/yassirog/the-startup-responsive-interactieve-website/wiki/%E2%9C%8F-Ontwerpen)
 * [Bouwen](https://github.com/yassirog/the-startup-responsive-interactieve-website/wiki/%F0%9F%9B%A0-Bouwen)
-* Integreren
+* [Integreren](https://github.com/yassirog/the-startup-responsive-interactieve-website/wiki/%F0%9F%93%A5-Integreren)
 * Testen
