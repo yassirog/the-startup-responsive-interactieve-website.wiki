@@ -2,8 +2,8 @@ Welkom op ,okm the-startup-responsive-interactieve-website wiki die over het bed
 
 Je kan over de volgende punten lezen:
 
-Analyseren
-Ontwerpen
-Bouwen
-Integreren
-Testen
+* Analyseren
+* Ontwerpen
+* Bouwen
+* Integreren
+* Testen
