@@ -1,3 +1,4 @@
+## Inleiding
 We hebben aan het begin van dit project een opdrachtgever aangewezen gekregen en in mijn geval was dit het bedrijf: Unc Inc. Ik en mijn squad gingen gelijk research doen naar het bedrijf en gingen direct een briefing schrijven.
 
 ## Briefing
